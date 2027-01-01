@@ -14,7 +14,7 @@ A Mac menu bar app that keeps what you copy, finds what you need and holds today
 - **Search panel, ⌥Space.** Apps, files, clips, notes and bookmarks. Also calculates, converts units and currencies, and shows the time in other cities. Type `?` for every command.
 - **Reminders.** Today's tasks from Apple Reminders. Type `todo call Anna tomorrow at 10`.
 - **Notes and snippets.** Right-click the heart for a notepad. Type a snippet's keyword in any app to insert its text.
-- **Keep awake.** For an hour, until a process ends, or until you turn it off.
+- **Keep awake.** For an hour, until a process ends, or until you turn it off. Also with the lid closed while the charger is connected, if you turn that on.
 - **Window shortcuts.** ⌃⌥ and the arrow keys. Off until you turn it on.
 
 ## Privacy
